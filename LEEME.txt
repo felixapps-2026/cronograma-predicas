@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.4.1 | Felix Apps
+Cronograma de Prédicas 4.5 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Excel y CSV conservan la fecha completa original.
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -18,3 +18,5 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.4: Buscador y filtros locales por predicador y fecha; combina con año y mes. Exportaciones conservan su alcance original.
 
 4.4.1: Corrección del nombre oficial Felix Apps.
+
+4.5: Inicio con logo durante 1,5 segundos (una vez cargada la imagen), seguido de bienvenida de 5 segundos, con Continuar para omitir la espera. Barra de búsqueda compacta y filtros plegables; se recuerda la preferencia local. No cambia Firebase ni el almacenamiento de cronogramas.

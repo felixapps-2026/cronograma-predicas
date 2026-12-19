@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.5.2 | Felix Apps
+Cronograma de Prédicas 4.5.3 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Excel y CSV conservan la fecha completa original.
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -24,3 +24,5 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.5.1: Se restaura el inicio original: logo dentro de la bienvenida, cierre automático a los 5 segundos y botón Continuar. Se conservan la barra de búsqueda compacta, los filtros plegables y todo lo demás de 4.5.
 
 4.5.2: Disposición > Predicador a exportar: elige Todos los predicadores o un nombre. En Exportar elige Mes seleccionado o Todo el año y abre la vista previa PDF, Word, Excel, PowerPoint, CSV, Texto o HTML. También se preselecciona el predicador elegido en el buscador; Limpiar filtros vuelve a Todos. El texto de búsqueda y la fecha exacta no limitan la exportación. Si no hay predicaciones del predicador en el período, se muestra un aviso. Los documentos filtrados omiten meses vacíos; CSV y Texto incluyen fechas completas y el nombre del predicador se añade al nombre de archivo. Firebase y los datos no cambian.
+
+4.5.3: Vista previa de todos los formatos con pestañas Archivo, Inicio, Diseño, Disposición y Vista; herramientas plegables. Cierra al hacer clic fuera del cuadro, con Esc o Cerrar. Desplazamiento con las flechas, Inicio/Fin, Re Pág/Av Pág, rueda del mouse, arrastre del documento o toque en móvil. En Vista, selecciona el zoom para desplazarte horizontalmente. Los colores de hoja y el zoom solo afectan la vista previa; los ajustes admitidos de formato actualizan el archivo de descarga. No cambia la configuración ni los datos de Firebase.

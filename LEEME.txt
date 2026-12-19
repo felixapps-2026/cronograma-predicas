@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.6.4 | Felix Apps
+Cronograma de Prédicas 4.6.5 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Los formatos de documentos disponibles son PDF y Word (.docx).
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -48,3 +48,5 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.6.3: Vista Tablas en teléfonos y pantallas de hasta 980 px. Por defecto se ajusta al ancho disponible con columnas proporcionales y celdas con texto adaptable. En Ancho de tabla se puede ampliar al 125%, 150%, 200% o usar Tabla amplia (deslizar); cada tabla se desplaza horizontalmente sin ampliar toda la pantalla. Se guarda por dispositivo. El botón de eliminar sigue disponible solo para el administrador en la tabla móvil; se oculta la columna de acciones del visitante para aprovechar espacio. En PC, tarjetas, otros modos de vista, PDF y Word no cambia el diseño.
 
 4.6.4: Zoom táctil en la vista previa PDF y Word. Separa dos dedos sobre el documento para ampliar y júntalos para reducir. El zoom se centra en la zona entre ambos dedos (hasta 400%); con un dedo se puede desplazar el documento. El menú Vista > Zoom conserva Ajustar a pantalla y las opciones predeterminadas, y refleja el zoom táctil usado. El gesto no modifica el archivo exportado ni abre accidentalmente los editores de celdas o del título.
+
+4.6.5: Autoajuste de los encabezados de columnas. Las palabras completas (FECHA, DÍA, HORA, LUGAR, PREDICADOR, TEMA y columnas adicionales) se conservan; si una palabra no cabe, se reduce únicamente la letra de su encabezado. Los encabezados de varias palabras pueden distribuirse en líneas completas. Se respeta el ancho configurado, sin cambiar los datos ni el tamaño de las celdas normales. Letra de encabezados permite elegir un tamaño máximo independiente en Documento y Vista previa > Inicio; el valor Igual a las tablas mantiene la fuente general como tamaño máximo. Se aplica en la tabla visible, PDF y Word.

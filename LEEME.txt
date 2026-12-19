@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.5.7 | Felix Apps
+Cronograma de Prédicas 4.5.9 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Los formatos de documentos disponibles son PDF y Word (.docx).
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -34,3 +34,7 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.5.6: Botón Continuar de la bienvenida con degradado azul, texto blanco y borde celeste. Se conservan las funciones de la versión 4.5.5.
 
 4.5.7: Botón Continuar centrado y de ancho automático, con tamaño, relleno y tipografía iguales a los del Plan de Trabajo Eclesiástico 10.0; conserva el fondo azul.
+
+4.5.8: Vista previa simplificada, inspirada en el Plan de Trabajo Eclesiástico 10.0. Solo se muestran Herramientas, Descargar y Cerrar al abrir; las pestañas Archivo, Inicio, Diseño, Disposición y Vista aparecen al desplegar Herramientas. Los cambios se aplican automáticamente; Actualizar vista aparece si falla una actualización. Los controles de restauración y navegación se agrupan en selectores. Los márgenes individuales aparecen al escoger Personalizado. Se conservan los atajos de teclado, el desplazamiento con mouse y toque, el cierre al pulsar fuera, la exportación PDF/Word, los temas y los datos Firebase.
+
+4.5.9: Herramientas de vista previa ampliadas: rango de meses (mantiene mes/año y predicador), papel Carta/A4/Oficio/Legal, fuente del encabezado, margen uniforme, meses consecutivos o separados, ajuste de ancho de columna y encabezado del documento por navegador. Administrador: editar predicaciones pulsando una celda, agregar y eliminar filas, y agregar hasta tres columnas adicionales editables. Las seis columnas originales se conservan. Las nuevas columnas se guardan como datos opcionales de cada fila en el cronograma existente y se incluyen en PDF y Word cuando se activa Columnas adicionales. Se conserva el proyecto Firebase y las reglas existentes. Actualice todos los clientes administrativos a esta versión antes de usar columnas adicionales, porque versiones antiguas no reconocen las filas ampliadas al restaurar respaldos. La paginación Word sigue siendo aproximada en pantalla.

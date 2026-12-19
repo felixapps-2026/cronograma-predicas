@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.6.5 | Felix Apps
+Cronograma de Prédicas 4.6.6 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Los formatos de documentos disponibles son PDF y Word (.docx).
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -50,3 +50,5 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.6.4: Zoom táctil en la vista previa PDF y Word. Separa dos dedos sobre el documento para ampliar y júntalos para reducir. El zoom se centra en la zona entre ambos dedos (hasta 400%); con un dedo se puede desplazar el documento. El menú Vista > Zoom conserva Ajustar a pantalla y las opciones predeterminadas, y refleja el zoom táctil usado. El gesto no modifica el archivo exportado ni abre accidentalmente los editores de celdas o del título.
 
 4.6.5: Autoajuste de los encabezados de columnas. Las palabras completas (FECHA, DÍA, HORA, LUGAR, PREDICADOR, TEMA y columnas adicionales) se conservan; si una palabra no cabe, se reduce únicamente la letra de su encabezado. Los encabezados de varias palabras pueden distribuirse en líneas completas. Se respeta el ancho configurado, sin cambiar los datos ni el tamaño de las celdas normales. Letra de encabezados permite elegir un tamaño máximo independiente en Documento y Vista previa > Inicio; el valor Igual a las tablas mantiene la fuente general como tamaño máximo. Se aplica en la tabla visible, PDF y Word.
+
+4.6.6: Se reemplaza la reducción automática de la letra por el ajuste del ancho de las columnas. Todos los encabezados conservan exactamente el tamaño seleccionado, con palabras completas y ancho proporcional; las columnas estrechas se amplían redistribuyendo el espacio disponible. En pantalla se permite desplazamiento horizontal cuando el ancho mínimo total excede el teléfono. PDF y Word comparten los anchos calculados y conservan márgenes y tamaño del documento. Si la hoja no tiene espacio suficiente para los encabezados seleccionados, se muestra un mensaje en la vista previa y se deshabilita la descarga hasta que se elija una orientación, papel o margen adecuado (o se cambie manualmente el tamaño de letra). El contenido y tamaño de letra de las filas normales no se cambian.

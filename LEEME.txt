@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.6.2 | Felix Apps
+Cronograma de Prédicas 4.6.3 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Los formatos de documentos disponibles son PDF y Word (.docx).
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -44,3 +44,5 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.6.1: En Herramientas > Disposición, los cuatro campos de márgenes permanecen visibles y editables con cualquier ajuste predefinido. Al modificar un valor, el ajuste pasa a Personalizado si ya no coincide con un preajuste. En Herramientas > Diseño, el fondo del espacio alrededor de las hojas es azul pizarra (#536d80) por defecto y se puede cambiar a cualquier color; la selección se guarda localmente. Restaurar > Fondo predeterminado recupera el color original. El color de hoja sigue siendo blanco hueso por defecto y ambos colores son solamente para la vista previa. No se imprimen ni se exportan.
 
 4.6.2: Toca directamente el título principal en el cronograma o en la vista previa para cambiar su tamaño de letra. También está disponible en los controles de formato y en Herramientas > Inicio de la vista previa. Admite de 8 a 36 pt, en pasos de 0.5 pt (valor predeterminado: 12 pt); se guarda localmente y se conserva en PDF y Word. No altera el tamaño de las tablas ni los encabezados de los meses.
+
+4.6.3: Vista Tablas en teléfonos y pantallas de hasta 980 px. Por defecto se ajusta al ancho disponible con columnas proporcionales y celdas con texto adaptable. En Ancho de tabla se puede ampliar al 125%, 150%, 200% o usar Tabla amplia (deslizar); cada tabla se desplaza horizontalmente sin ampliar toda la pantalla. Se guarda por dispositivo. El botón de eliminar sigue disponible solo para el administrador en la tabla móvil; se oculta la columna de acciones del visitante para aprovechar espacio. En PC, tarjetas, otros modos de vista, PDF y Word no cambia el diseño.

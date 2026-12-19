@@ -1,4 +1,4 @@
-Cronograma de Prédicas 4.5.5 | Felix Apps
+Cronograma de Prédicas 4.5.7 | Felix Apps
 Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Los formatos de documentos disponibles son PDF y Word (.docx).
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
@@ -30,3 +30,7 @@ Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
 4.5.4: Galería de 22 temas visuales, con colores corregidos de encabezado, fondo y tablas. Se mantiene la preferencia local y se reparan valores de color inválidos de versiones anteriores. En Diseño o Temas puedes cambiar de forma independiente el color de las líneas internas y el contorno exterior de las tablas. Los mismos colores se aplican a las tablas del cronograma y a sus exportaciones PDF, Word, Excel y HTML. En la vista previa, Diseño permite ajustar ambos colores antes de descargar y restaurar los bordes. CSV, texto y PowerPoint (diapositivas de texto) no contienen tablas con bordes configurables. Firebase y los cronogramas no cambian.
 
 4.5.5: Se simplifica la exportación de cronogramas: únicamente PDF y Word (.docx). Se eliminan los formatos Excel, PowerPoint, CSV, Texto y HTML del menú y de la vista previa. Se mantienen los 22 temas, las líneas y el contorno de tablas, las pestañas de vista previa, los filtros, márgenes y orientación, así como la copia de seguridad y restauración de datos JSON (no es un formato de exportación del cronograma). Firebase no requiere cambios.
+
+4.5.6: Botón Continuar de la bienvenida con degradado azul, texto blanco y borde celeste. Se conservan las funciones de la versión 4.5.5.
+
+4.5.7: Botón Continuar centrado y de ancho automático, con tamaño, relleno y tipografía iguales a los del Plan de Trabajo Eclesiástico 10.0; conserva el fondo azul.

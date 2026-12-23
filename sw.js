@@ -1,5 +1,5 @@
-const CACHE="felix-predicas-v467-offline", PREFIX="felix-predicas-";
-const SHELL=["./", "./index.html", "./base.js", "./cloud.js", "./offline-core.js", "./offline-ready.js", "./manifest.json", "./icon-192-v32.png", "./icon-512-v32.png"], REMOTE=["https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js", "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js", "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js"], FIREBASE="https://www.gstatic.com/firebasejs/13.4.0/";
+const CACHE="felix-predicas-v469-offline", PREFIX="felix-predicas-";
+const SHELL=["./", "./index.html", "./base.js", "./cloud.js", "./offline-core.js", "./offline-ready.js", "./manifest.json", "./icon-192-v469.png", "./icon-512-v469.png"], REMOTE=["https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js", "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js", "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js"], FIREBASE="https://www.gstatic.com/firebasejs/13.4.0/";
 const allowed=u=>REMOTE.includes(u)||u.startsWith(FIREBASE)&&/\.js(?:$|\?)/.test(u);
 async function warm(cache,urls=REMOTE,seen=new Set()){
  for(const url of urls){if(seen.has(url))continue;seen.add(url);

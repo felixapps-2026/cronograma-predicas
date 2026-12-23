@@ -29,7 +29,7 @@ function refreshStatus(){
  discard.hidden=true;
  if(window.cloudAdmin&&d){status(navigator.onLine?'Guardado en este dispositivo · pendiente de sincronizar':'Sin conexión · cambios guardados, pendientes de sincronizar','pending');return}
  if(!navigator.onLine){status(publicKnown?'Sin conexión · copia local'+(window.cloudAdmin?' · administrador':' · consulta'):'Sin conexión · datos de base; abra con internet para descargar los publicados','pending');return}
- if(!publicLive||(window.cloudAdmin&&!privateLive)){status('Copia local · esperando conexión a Firebase','pending');return}
+ if(!publicLive||(window.cloudAdmin&&!privateLive)){status(window.cloudAdmin?'Administrador · copia local':'Visitante · consulta local');return}
  if(window.cloudAdmin)status(publicKnown&&published?.data?'Administrador · Datos sincronizados':'Administrador · Listo para primera publicación');
  else status(publicKnown&&published?.data?'Visitante · Datos publicados':'Visitante · Esperando datos publicados');
 }
@@ -102,4 +102,4 @@ try{
   publicLive=!snap.metadata.fromCache;if(snap.metadata.fromCache&&!snap.exists()&&!publicKnown)return;
   try{acceptPublic(snap.exists()?JSON.parse(snap.data().data):null);eligible()}catch(e){status('Error al leer los datos publicados','error')}
  },e=>status('No se pudo consultar Firebase: '+e.code,'pending'));
-}catch(e){status('Firebase no disponible · consulta local. Abra con internet para preparar la aplicación.','pending');controls();}
+}catch(e){status('Consulta local · no se pudo sincronizar. Vuelva a abrir con internet.','pending');controls();}
